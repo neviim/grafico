@@ -1,0 +1,11 @@
+.{
+    .name = .grafico,
+    .version = "0.1.0",
+    .fingerprint = 0xfb5343ff3a134878,
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
